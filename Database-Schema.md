@@ -12,7 +12,7 @@ Welcome to the mumblr wiki!
 | updated at      | datetime  | not null              |
 
 **Posts**
-| Column      | Data_type | Details               |
+| Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary_key |
 | post_id     | integer   | foreign_key           |
@@ -25,7 +25,7 @@ Welcome to the mumblr wiki!
 * user_id references users
 
 **Likes (join table)**
-| Column     | Data_type | Details               |
+| Column Name| Data Type | Details               |
 |------------|-----------|-----------------------|
 | id         | integer   | not null, primary_key |
 | user_id    | integer   | not null, foreign_key |
@@ -36,7 +36,7 @@ Welcome to the mumblr wiki!
 * post_id references posts
 
 **Follows (join table)** 
-| Column       | data_type | details               |
+| Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary_key |
 | user_id      | integer   | not null, foreign_key |
@@ -47,7 +47,7 @@ Welcome to the mumblr wiki!
 * followers_id references users
 
 **Replies**
-| Column     | data_type | details               |
+| Column Name| Data Type | Details               |
 |------------|-----------|-----------------------|
 | id         | integer   | not null, primary_key |
 | user_id    | integer   | not null, foreign_key |
