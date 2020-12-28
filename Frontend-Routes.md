@@ -9,11 +9,10 @@
 
 # /users/:userId
 
-# /users/:userId/postId
-
 # /posts/:postId
 
 # /dashboard
+if logged in
 
 
 
