@@ -16,10 +16,10 @@ Welcome to the mumblr wiki!
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary_key |
 | post_id     | integer   | foreign_key           |
-| body        | text      | not null              |
+| body        | text      |                       |
 | content_url | text      |                       |
 | tags        | string    |                       |
-| user_id     | integer   |                       |
+| user_id     | integer   |  foreign key          |
 | created_at  | date_time | not null              |
 | updated_at  | date_time | not null              |
 * user_id references users
@@ -40,7 +40,7 @@ Welcome to the mumblr wiki!
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary_key |
 | user_id      | integer   | not null, foreign_key |
-| followers_id | integer   | not null, foreign_key |
+| followed_id  | integer   | not null, foreign_key |
 | created_at   | date_time | not null              |
 | updated_at   | date_time | not null              |
 * user_id references users
@@ -58,3 +58,12 @@ Welcome to the mumblr wiki!
 * user_id references users 
 * post_id references posts 
 
+**tags**
+id
+post id
+string
+
+**Reblog bonus**
+id 
+post id
+user id
